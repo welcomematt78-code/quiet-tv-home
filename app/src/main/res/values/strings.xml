@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Quiet TV Home</string>
+    <string name="home_service_name">Quiet TV Home button</string>
+    <string name="home_service_description">Sends the remote\'s Home button to Quiet TV Home. On Google\'s account chooser it reads the account names to see whose account is active, keeps only which profile that is, and stores or sends nothing else.</string>
+</resources>

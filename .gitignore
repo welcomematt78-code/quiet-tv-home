@@ -1,0 +1,18 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+*.apk
+*.aab
+
+# Machine-specific settings and secrets (your TMDB token lives in local.properties)
+local.properties
+*.key
+*.jks
+*.keystore
+.env
+
+# Editors and OS
+.idea/
+*.iml
+.DS_Store

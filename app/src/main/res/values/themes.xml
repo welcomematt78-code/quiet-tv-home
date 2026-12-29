@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.QuietTvHome" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <color name="background">#161210</color>
+</resources>
