@@ -1,0 +1,23 @@
+name: TV compatibility report
+description: Share a test result or a specific suggestion.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Omit household names, account screens, locations, network addresses, APKs and API tokens.
+  - type: input
+    id: environment
+    attributes:
+      label: Test environment
+      description: Which TV or streaming device and Android version did you try?
+  - type: textarea
+    id: experience
+    attributes:
+      label: What did you try?
+      description: Did the Home button, account switching and remote navigation work? Which feature behaved differently?
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What one change would help you most?

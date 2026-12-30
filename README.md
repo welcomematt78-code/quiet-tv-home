@@ -1,6 +1,12 @@
 # Quiet TV Home
 
-A calm, ad-free home screen for Google TV. It shows only the apps you choose, gives each person their own look, and collects nothing about what you watch.
+Press Home and go straight to the apps you picked. Quiet TV Home is an ad-free Google TV launcher with individual profiles and an optional watchlist for returning shows.
+
+[Build and install](#set-it-up) · [Switch back](#go-back-to-googles-home-screen) · [Privacy](#privacy) · [Report device compatibility](https://github.com/welcomematt78-code/quiet-tv-home/issues/new?template=feedback.yml)
+
+**Source build required.** The project uses Kotlin and Jetpack Compose. You can try the launcher without a TMDB token. Keep your configured APK private if you add a token.
+
+## What’s on the screen
 
 - **Only your apps.** Up to eight tiles, in your order. No ads, no sponsored rows.
 - **A screen per person.** It follows the account picked on Google TV's own "Choose an account" screen. Two themes are included, plus a shared screen for everyone else.
@@ -10,6 +16,10 @@ A calm, ad-free home screen for Google TV. It shows only the apps you choose, gi
 - **The Home button comes here** instead of Google's home screen, using an accessibility service you turn on.
 
 Built for and used on the Google TV Streamer (4K). Other Google TV devices on Android 12 or later may work, but haven't been tested. The Home button, profiles and smart home button depend on Google's launcher (`com.google.android.apps.tv.launcherx`), so a Google update could break them.
+
+## Help test other TVs
+
+[Share a device report](https://github.com/welcomematt78-code/quiet-tv-home/issues/new?template=feedback.yml) with your model, Android version and whether Home and account switching worked. A successful test is useful too. Leave out account names, tokens and photos of your profile screen.
 
 ## Set it up
 
@@ -122,3 +132,7 @@ This product uses the TMDB API but is not endorsed or certified by TMDB. Streami
 Josefin Sans and Inter are used under the SIL Open Font License; see [`FONT-LICENSES-OFL.txt`](FONT-LICENSES-OFL.txt). Everything else is under the [MIT License](LICENSE).
 
 This is a personal project, not affiliated with Google or any streaming service. Their names are trademarks of their owners.
+
+## Related project
+
+[Helm](https://github.com/welcomematt78-code/helm) is an Android phone launcher with live aircraft radar and daylight-responsive wallpapers.
